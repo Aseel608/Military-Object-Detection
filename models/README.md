@@ -1,14 +1,25 @@
 # Trained Models
 
-This directory provides information about the trained object detection models.
+This directory contains information and download links for the trained object detection models used in this project.
 
-## YOLOv8n
-Trained model weights: best.pt
+## 1. YOLOv8n
 
-## SSD300
-Trained model weights:(https://drive.google.com/file/d/1W-GpN7NHCD4ErzQl_nP06RoiKrBJs3V-/view?usp=sharing).
+- Model: YOLOv8n
+- Weights file: `best.pt`
+- Location: Available directly in this repository.
 
-## RetinaNet
-Trained model weights: https://drive.google.com/file/d/1qbUdg4c6-iVmqeYNTfS84ylpBvgLFtO_/view?usp=sharing.
+## 2. SSD300
 
-Large model files may be provided through external download links.
+- Model: SSD300
+- Trained weights: [Download SSD300 Weights](https://drive.google.com/file/d/1W-GpN7HNCD4ErzQ1_nP06RoiKrBJ3sV-/view?usp=sharing)
+
+## 3. RetinaNet
+
+- Model: RetinaNet
+- Trained weights: [Download RetinaNet Weights](https://drive.google.com/file/d/1qbUdg4c6-iVmqeYNTfS84ylpBvgLftO_/view?usp=sharing)
+
+## Notes
+
+- Large model files are provided through external download links because of GitHub file size limitations.
+- Download the required weights before running model inference or evaluation.
+- Make sure the downloaded weights are loaded using the corresponding model architecture.
